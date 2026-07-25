@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="a">Welcome</h1>
+    <p id="b"></p>
+    <p id="para"></p>
+    <ul id="hj"></ul>
+    <h2></h2>
+    <button id="btn">click me</button>
+    <input id="in" placeholder="Enter ur name">
+</body>
+<script>
+    if(a=false){
+    let ans=document.getElementById("a")
+    ans.innerText="Vedhika"
+    }
+    let p=document.createElement("b")
+    p.innerText="Hello"
+    document.body.append(p)
+    //setTimeout(()=>{
+       // document.write("Hello Everybody")
+    //},3000)
+   // setInterval(()=>{
+      //  document.write("Make Fast")
+   // },2000)
+    let q=document.querySelector("h2")
+    q.innerText="Hey You!"
+
+    let d=document.createElement("hj");
+    ["Hefa","Niran","Priya"].forEach((i)=>{
+        let li=document.createElement("li");
+        li.innerText=i;
+        hj.appendChild(li);
+        
+
+
+    });
+
+document.body.append(hj);
+
+let btn=document.getElementById("btn")
+btn.addEventListener("click",()=>{
+    alert("You clicked Me")
+})
+btn.addEventListener("mouseover",()=>{
+    btn.innerText="Nice"
+})
+btn.addEventListener("mouseout",()=>{
+    btn.innerText="click me"
+})
+let ins=document.getElementById("in")
+ins.addEventListener("change",(e)=>
+{
+let para=document.getElementById("para").innerText=`${e.target.value}`
+document.write(e,target.value);
+})
+</script>
+</html>

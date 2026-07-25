@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="title">Welcome</h1>
+    <p id="info">Everyone</p>
+     <button id="btn">Click Me</button>
+     <p id="text">Hello!</p>
+    <script>
+        let heading=document.getElementById("title").style.backgroundColor="red"
+        heading.innerText="All"
+        let newpara=document.createElement("pt")
+        newpara.innerText="javascript"
+        document.body.appendChild(newpara)
+        let par=document.getElementById("info")
+        par.remove()
+        let btn=document.getElementById("btn")
+        btn.addEventListener("click", ()=>{
+            document.getElementById("text").innerHTML="<p><b>Button clicked</b></p>";
+        })
+       
+
+    </script>
+</body>
+</html>

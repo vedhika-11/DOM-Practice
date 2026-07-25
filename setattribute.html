@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <div id="a">Hi</div>
+  <p id="para">hello</p>
+  <a href="">clickme</a>
+  <h1 id="head">Welcome</h1>
+  <ol id="ol"></ol>
+  <button id="btn">ClickMe</button>
+  <input type="text" id="input">
+  <form id="forms">
+    <input type="text" placeholder="Enter your name">
+     <input type="password" placeholder="Enter your password">
+     <button type="submit">clickme</button>
+  </form>
+  <script>
+    let btn=document.getElementById("btn");
+    btn.addEventListener("click",()=>{
+        alert("clicked")
+    })
+    btn.addEventListener("mouseover",()=>{
+        alert("clicked")
+    })
+    let input=document.getElementById("input");
+    input.addEventListener("input",(e)=>{
+        document.write(e.data)
+
+    })
+
+    let link=document.querySelector("a");
+    link.setAttribute("href","https://www.amazon.com");
+
+    let ul=document.createElement("ol");
+    let s=["Apple","Mango","Orange"];
+    s.forEach((item)=>{
+        let li=document.createElement("li")
+        li.innerText=item;
+        ol.appendChild(li);
+
+
+    })
+
+    document.body.appendChild("ol");
+    setTimeout(()=>{
+        let z=document.getElementById("head");
+        z.style.color="blue";
+
+    },3000);
+
+  </script>
+</body>
+</html>
